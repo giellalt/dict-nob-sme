@@ -93168,7 +93168,14 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
+	         <re>advarsel</re>
             <t pos="N">várrehus</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+	         <re>forvarsel</re>
+            <t nr="PlT" pos="N">ovdasat</t>
          </tg>
       </mg>
    </e>
@@ -206904,16 +206911,6 @@
       <mg>
          <tg xml:lang="sme">
             <t pos="N">galmmihanortnet</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="fad">
-      <lg>
-         <l pos="N">innevarsel</l>
-      </lg>
-      <mg>
-         <tg xml:lang="sme">
-            <t pos="N">ovdasaš</t>
          </tg>
       </mg>
    </e>
