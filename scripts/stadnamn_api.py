@@ -16,7 +16,7 @@ except ImportError:
     exit(MISSING_DEP_HELP)
 
 api_endpoint = "https://ws.geonorge.no/stedsnavn/v1/sted"
-placequerystring = Template("?sok=$placename&utkoordsys=4258&treffPerSide=10&side=1")
+placequerystring = Template("?sok=$placename&utkoordsys=4258&treffPerSide=300&side=1")
 
 iso_to_norwegian = {
     "sme": "Nordsamisk",
