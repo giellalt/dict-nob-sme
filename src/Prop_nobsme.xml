@@ -976,8 +976,15 @@
          <l pos="N" type="Prop">Karnes</l>
       </lg>
       <mg>
+         <re>nes</re>
          <tg xml:lang="sme">
-            <t pos="N" type="Prop">Gárnjárga</t>
+            <t pos="N" reg="Lyngen" type="Prop">Gárnjárga</t>
+         </tg>
+      </mg>
+      <mg>
+         <re>grend</re>
+         <tg xml:lang="sme">
+            <t pos="N" reg="Lyngen" type="Prop">Fiinnavuolli</t>
          </tg>
       </mg>
    </e>
@@ -1048,6 +1055,11 @@
       <mg>
          <tg xml:lang="sme">
             <t pos="N" reg="Berlevåg" type="Prop">Guittanas</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <t pos="N" reg="Karlsøy, Hammerfest" type="Prop">Vilgesnjárga</t>
          </tg>
       </mg>
    </e>
@@ -1872,7 +1884,17 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" type="Prop">Stuoragohppi</t>
+            <t pos="N" reg="Porsanger, Sør-Varanger" type="Prop">Stuorragohppi</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <t pos="N" reg="Sør-Varanger" type="Prop">Nirvagohppi</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <t pos="N" reg="Sør-Varanger" type="Prop">Stuorraluokta</t>
          </tg>
       </mg>
    </e>
@@ -3966,7 +3988,12 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Hárvvesvággi</t>
+            <t pos="N" reg="Narvik" src="SK" type="Prop">Hárvvesvággi</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <t pos="N" reg="Senja" src="SK" type="Prop">Buhkkavuopmi</t>
          </tg>
       </mg>
    </e>
@@ -4006,12 +4033,12 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Iisavággi</t>
+            <t pos="N" reg="Loppa" src="SK" type="Prop">Iisavággi</t>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Čievččasvággi</t>
+            <t pos="N" reg="Målselv" src="SK" type="Prop">Čievččasvággi</t>
          </tg>
       </mg>
    </e>
@@ -4572,7 +4599,7 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Njávdámvuonna</t>
+            <t pos="N" src="SK" type="Prop">Čoalbmi</t>
          </tg>
       </mg>
    </e>
@@ -4707,7 +4734,7 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Riebevággi</t>
+            <t pos="N" reg="Tjeldsund" src="SK" type="Prop">Rebevággi</t>
          </tg>
       </mg>
    </e>
@@ -5282,7 +5309,7 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Smálkovággi</t>
+            <t pos="N" src="SK" type="Prop">Smálákvággi</t>
          </tg>
       </mg>
    </e>
@@ -5668,16 +5695,6 @@
    </e>
    <e>
       <lg>
-         <l pos="N" type="Prop">Oksefjorden</l>
-      </lg>
-      <mg>
-         <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Vuoksavuotna</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="N" type="Prop">Tepphaugdalen</l>
       </lg>
       <mg>
@@ -5822,7 +5839,12 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Ákšovuotna</t>
+            <t pos="N" reg="Nordreisa" src="SK" type="Prop">Ákšovuotna</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <t pos="N" reg="Lebesby" src="SK" type="Prop">Vuoksavuotna</t>
          </tg>
       </mg>
    </e>
@@ -5902,7 +5924,8 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Čižževuotna</t>
+            <t pos="N" reg="Sør-Varanger" src="SK" type="Prop">Cizášvuonna</t>
+            <t pos="N" reg="Sør-Varanger" src="SK" type="Prop">Čihčevuonna</t>
          </tg>
       </mg>
    </e>
@@ -6623,7 +6646,12 @@
       </lg>
       <mg>
          <tg xml:lang="sme">
-            <t pos="N" src="SK" type="Prop">Sállir</t>
+            <t pos="N" reg="Tromsø" src="SK" type="Prop">Sállir</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <t pos="N" reg="Hammerfest" src="SK" type="Prop">Fálá</t>
          </tg>
       </mg>
    </e>
